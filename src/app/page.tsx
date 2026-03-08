@@ -94,6 +94,10 @@ export default function LandingPage() {
           tagAnimation="slide-up"
           textboxLayout="default"
           useInvertedBackground={false}
+          buttons={[
+            { text: "Start Your Project Today", href: "contact" },
+          ]}
+          buttonAnimation="slide-up"
           features={[
             {
               id: 1,
