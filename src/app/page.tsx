@@ -48,7 +48,7 @@ export default function LandingPage() {
           tagIcon={Zap}
           tagAnimation="slide-up"
           imagePosition="right"
-          imageSrc="http://img.b2bpic.net/free-photo/tablet-shows-analytics-data-meeting_482257-120318.jpg?_wi=1"
+          imageSrc="http://img.b2bpic.net/free-photo/tablet-shows-analytics-data-meeting_482257-120318.jpg"
           imageAlt="Digital marketing dashboard"
           mediaAnimation="blur-reveal"
           buttons={[
@@ -59,13 +59,13 @@ export default function LandingPage() {
           testimonials={[
             {
               name: "Michael Torres",              handle: "Owner, Torres Construction",              testimonial: "Within 3 months, we went from zero online presence to landing 5+ qualified leads per week. Game-changing results.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/confident-indian-business-man-sitting-armchair_1262-3183.jpg?_wi=1"},
+              imageSrc: "http://img.b2bpic.net/free-photo/confident-indian-business-man-sitting-armchair_1262-3183.jpg"},
             {
               name: "Sarah Chen",              handle: "CEO, Chen's Salon & Spa",              testimonial: "Their team understood our local market perfectly. Bookings increased by 200% in the first quarter. Absolutely brilliant.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/male-executive-with-glasses_1098-760.jpg?_wi=1"},
+              imageSrc: "http://img.b2bpic.net/free-photo/male-executive-with-glasses_1098-760.jpg"},
           ]}
           testimonialRotationInterval={5000}
-          background={{ variant: "aurora" }}
+          background={{ variant: "glowing-orb" }}
           useInvertedBackground={false}
         />
       </div>
@@ -98,16 +98,16 @@ export default function LandingPage() {
           features={[
             {
               id: 1,
-              title: "Discovery & Strategy",              description: "We analyze your business, competitors, and local market to create a targeted digital strategy that generates qualified leads.",              imageSrc: "http://img.b2bpic.net/free-photo/tablet-shows-analytics-data-meeting_482257-120318.jpg?_wi=2"},
+              title: "Discovery & Strategy",              description: "We analyze your business, competitors, and local market to create a targeted digital strategy that generates qualified leads.",              imageSrc: "http://img.b2bpic.net/free-photo/tablet-shows-analytics-data-meeting_482257-120318.jpg"},
             {
               id: 2,
-              title: "Design & Development",              description: "Our team builds a high-converting website optimized for your target audience with seamless user experience and fast load times.",              imageSrc: "http://img.b2bpic.net/free-photo/tablet-shows-analytics-data-meeting_482257-120318.jpg?_wi=3"},
+              title: "Design & Development",              description: "Our team builds a high-converting website optimized for your target audience with seamless user experience and fast load times.",              imageSrc: "http://img.b2bpic.net/free-photo/tablet-shows-analytics-data-meeting_482257-120318.jpg"},
             {
               id: 3,
-              title: "Launch & Optimization",              description: "We deploy your website, set up analytics, and continuously optimize based on real user data to maximize conversions.",              imageSrc: "http://img.b2bpic.net/free-photo/tablet-shows-analytics-data-meeting_482257-120318.jpg?_wi=4"},
+              title: "Launch & Optimization",              description: "We deploy your website, set up analytics, and continuously optimize based on real user data to maximize conversions.",              imageSrc: "http://img.b2bpic.net/free-photo/tablet-shows-analytics-data-meeting_482257-120318.jpg"},
             {
               id: 4,
-              title: "Growth & Scaling",              description: "We implement ongoing marketing strategies to drive consistent traffic, leads, and revenue growth month after month.",              imageSrc: "http://img.b2bpic.net/free-photo/tablet-shows-analytics-data-meeting_482257-120318.jpg?_wi=5"},
+              title: "Growth & Scaling",              description: "We implement ongoing marketing strategies to drive consistent traffic, leads, and revenue growth month after month.",              imageSrc: "http://img.b2bpic.net/free-photo/tablet-shows-analytics-data-meeting_482257-120318.jpg"},
           ]}
         />
       </div>
@@ -124,10 +124,10 @@ export default function LandingPage() {
           animationType="slide-up"
           testimonials={[
             {
-              id: "1",              name: "James Rodriguez",              role: "Owner, Rodriguez Plumbing Services",              testimonial: "Deulkar Digital transformed how we reach customers. We went from struggling to get leads to having a waiting list. Their expertise in local SEO is unmatched.",              imageSrc: "http://img.b2bpic.net/free-photo/confident-indian-business-man-sitting-armchair_1262-3183.jpg?_wi=2",              icon: Quote,
+              id: "1",              name: "James Rodriguez",              role: "Owner, Rodriguez Plumbing Services",              testimonial: "Deulkar Digital transformed how we reach customers. We went from struggling to get leads to having a waiting list. Their expertise in local SEO is unmatched.",              imageSrc: "http://img.b2bpic.net/free-photo/confident-indian-business-man-sitting-armchair_1262-3183.jpg",              icon: Quote,
             },
             {
-              id: "2",              name: "Emily Watson",              role: "Manager, Watson's Digital Marketing",              testimonial: "The team's strategic approach and attention to detail delivered results beyond our expectations. Our conversion rate tripled within 6 months.",              imageSrc: "http://img.b2bpic.net/free-photo/male-executive-with-glasses_1098-760.jpg?_wi=2",              icon: Quote,
+              id: "2",              name: "Emily Watson",              role: "Manager, Watson's Digital Marketing",              testimonial: "The team's strategic approach and attention to detail delivered results beyond our expectations. Our conversion rate tripled within 6 months.",              imageSrc: "http://img.b2bpic.net/free-photo/male-executive-with-glasses_1098-760.jpg",              icon: Quote,
             },
             {
               id: "3",              name: "David Kim",              role: "Founder, Kim's Home Services",              testimonial: "Professional, responsive, and results-oriented. Deulkar Digital isn't just an agency – they're true business partners invested in our success.",              imageSrc: "http://img.b2bpic.net/free-photo/confident-businessman-with-colleagues_107420-74320.jpg",              icon: Quote,
@@ -185,7 +185,7 @@ export default function LandingPage() {
             {
               id: "5",              title: "What if I'm not happy with the results?",              content: "Your satisfaction is our priority. We offer a satisfaction guarantee on all projects. If you're not happy with our work within 30 days of launch, we'll make adjustments at no additional cost. We're committed to your success."},
             {
-              id: "6",              title: "Can you help with lead generation specifically?",              content: "Yes, lead generation is our specialty. We combine technical SEO, content strategy, paid advertising, and conversion optimization to ensure your website consistently generates qualified leads from your target audience in your local market."},
+              id: "6",              title: "Can you help with lead generation specifically?",              content: "Yes, lead generation is our specialty. We combine technical SEO, content strategy, paid advertising, and conversion optimization to ensure your website consistently generates qualified leads from your target audience in your local market."}
           ]}
         />
       </div>
